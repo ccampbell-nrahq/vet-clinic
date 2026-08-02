@@ -8,7 +8,7 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-navy-100 bg-white/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-red-100 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
         <Logo />
 
@@ -17,14 +17,14 @@ export function Header() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-navy-700 transition-colors hover:text-navy-900"
+              className="text-sm font-medium text-red-700 transition-colors hover:text-red-900"
             >
               {link.label}
             </a>
           ))}
           <a
             href="#hero"
-            className="rounded-full bg-navy-800 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-navy-900"
+            className="rounded-full bg-red-800 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-red-900"
           >
             Book appointment
           </a>
@@ -32,7 +32,7 @@ export function Header() {
 
         <button
           type="button"
-          className="inline-flex items-center justify-center rounded-md p-2 text-navy-700 md:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-red-700 md:hidden"
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
@@ -48,13 +48,13 @@ export function Header() {
       </div>
 
       {menuOpen && (
-        <nav className="border-t border-navy-100 px-4 py-4 md:hidden" aria-label="Mobile navigation">
+        <nav className="border-t border-red-100 px-4 py-4 md:hidden" aria-label="Mobile navigation">
           <div className="flex flex-col gap-3">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-navy-700 transition-colors hover:text-navy-900"
+                className="text-sm font-medium text-red-700 transition-colors hover:text-red-900"
                 onClick={() => setMenuOpen(false)}
               >
                 {link.label}
@@ -62,7 +62,7 @@ export function Header() {
             ))}
             <a
               href="#hero"
-              className="mt-2 rounded-full bg-navy-800 px-5 py-2 text-center text-sm font-medium text-white"
+              className="mt-2 rounded-full bg-red-800 px-5 py-2 text-center text-sm font-medium text-white"
               onClick={() => setMenuOpen(false)}
             >
               Book appointment

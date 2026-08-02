@@ -20,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="bg-white text-navy-900 antialiased">{children}</body>
+      <body className="bg-white text-red-900 antialiased">{children}</body>
     </html>
   );
 }

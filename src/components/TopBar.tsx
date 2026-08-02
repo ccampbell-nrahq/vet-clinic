@@ -3,7 +3,7 @@ import { SocialIcon } from "./SocialIcon";
 
 export function TopBar() {
   return (
-    <div className="bg-navy-900 text-white">
+    <div className="bg-red-900 text-white">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-2 text-xs sm:flex-row sm:text-sm">
         <div className="flex items-center gap-4">
           {SOCIAL_LINKS.map((link) => (
@@ -13,14 +13,14 @@ export function TopBar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={link.label}
-              className="text-navy-200 transition-colors hover:text-white"
+              className="text-red-200 transition-colors hover:text-white"
             >
               <SocialIcon icon={link.icon} />
             </a>
           ))}
         </div>
 
-        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-navy-100">
+        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-red-100">
           <a
             href={CLINIC.phoneHref}
             className="flex items-center gap-1.5 transition-colors hover:text-white"
