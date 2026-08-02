@@ -3,16 +3,16 @@ import { TESTIMONIALS } from "@/lib/constants";
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="bg-navy-900 py-20 text-white">
+    <section id="testimonials" className="bg-red-900 py-20 text-white">
       <div className="mx-auto max-w-7xl px-4">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-widest text-navy-300">
+          <p className="text-sm font-semibold uppercase tracking-widest text-red-300">
             Testimonials
           </p>
           <h2 className="mt-3 font-serif text-3xl font-bold md:text-4xl">
             What our clients say
           </h2>
-          <p className="mt-4 text-navy-200">
+          <p className="mt-4 text-red-200">
             The trust of the families we serve is our greatest reward.
           </p>
         </div>
@@ -21,10 +21,10 @@ export function Testimonials() {
           {TESTIMONIALS.map((testimonial) => (
             <blockquote
               key={testimonial.name}
-              className="flex flex-col rounded-2xl bg-navy-800/50 p-6 ring-1 ring-navy-700"
+              className="flex flex-col rounded-2xl bg-red-800/50 p-6 ring-1 ring-red-700"
             >
               <div className="flex items-center gap-4">
-                <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full ring-2 ring-navy-600">
+                <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full ring-2 ring-red-600">
                   <Image
                     src={testimonial.image}
                     alt={testimonial.name}
@@ -37,10 +37,10 @@ export function Testimonials() {
                   <cite className="not-italic font-semibold text-white">
                     {testimonial.name}
                   </cite>
-                  <p className="text-xs text-navy-300">{testimonial.role}</p>
+                  <p className="text-xs text-red-300">{testimonial.role}</p>
                 </div>
               </div>
-              <p className="mt-4 flex-1 text-sm leading-relaxed text-navy-100">
+              <p className="mt-4 flex-1 text-sm leading-relaxed text-red-100">
                 &ldquo;{testimonial.quote}&rdquo;
               </p>
               <div className="mt-4 flex gap-0.5 text-amber-400" aria-label="5 stars">

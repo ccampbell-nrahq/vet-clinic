@@ -6,13 +6,13 @@ export function Services() {
     <section id="services" className="bg-white py-20">
       <div className="mx-auto max-w-7xl px-4">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-widest text-navy-600">
+          <p className="text-sm font-semibold uppercase tracking-widest text-red-600">
             Services & Pricing
           </p>
-          <h2 className="mt-3 font-serif text-3xl font-bold text-navy-900 md:text-4xl">
+          <h2 className="mt-3 font-serif text-3xl font-bold text-red-900 md:text-4xl">
             Complete care, transparent pricing
           </h2>
-          <p className="mt-4 text-navy-600">
+          <p className="mt-4 text-red-600">
             We offer a wide range of veterinary services tailored to each
             patient&apos;s needs. Prices are indicative — an initial consultation
             helps us determine the right treatment plan.
@@ -23,7 +23,7 @@ export function Services() {
           {SERVICES.map((service) => (
             <article
               key={service.title}
-              className="group overflow-hidden rounded-2xl border border-navy-100 bg-white shadow-sm transition-shadow hover:shadow-lg"
+              className="group overflow-hidden rounded-2xl border border-red-100 bg-white shadow-sm transition-shadow hover:shadow-lg"
             >
               <div className="relative h-48 overflow-hidden">
                 <Image
@@ -33,16 +33,16 @@ export function Services() {
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-900/60 to-transparent" />
-                <span className="absolute bottom-4 right-4 rounded-full bg-white px-4 py-1.5 text-sm font-bold text-navy-800">
+                <div className="absolute inset-0 bg-gradient-to-t from-red-900/60 to-transparent" />
+                <span className="absolute bottom-4 right-4 rounded-full bg-white px-4 py-1.5 text-sm font-bold text-red-800">
                   {service.price}
                 </span>
               </div>
               <div className="p-6">
-                <h3 className="font-serif text-xl font-bold text-navy-900">
+                <h3 className="font-serif text-xl font-bold text-red-900">
                   {service.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-navy-600">
+                <p className="mt-2 text-sm leading-relaxed text-red-600">
                   {service.description}
                 </p>
               </div>
