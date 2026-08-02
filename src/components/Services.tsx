@@ -7,15 +7,15 @@ export function Services() {
       <div className="mx-auto max-w-7xl px-4">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-widest text-navy-600">
-            Servicii & Prețuri
+            Services & Pricing
           </p>
           <h2 className="mt-3 font-serif text-3xl font-bold text-navy-900 md:text-4xl">
-            Îngrijire completă, prețuri transparente
+            Complete care, transparent pricing
           </h2>
           <p className="mt-4 text-navy-600">
-            Oferim o gamă largă de servicii veterinare, adaptate nevoilor fiecărui
-            pacient. Prețurile sunt orientative — consultația inițială ne ajută să
-            stabilim planul de tratament potrivit.
+            We offer a wide range of veterinary services tailored to each
+            patient&apos;s needs. Prices are indicative — an initial consultation
+            helps us determine the right treatment plan.
           </p>
         </div>
 

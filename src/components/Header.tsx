@@ -12,7 +12,7 @@ export function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
         <Logo />
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Navigare principală">
+        <nav className="hidden items-center gap-8 md:flex" aria-label="Main navigation">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
@@ -26,14 +26,14 @@ export function Header() {
             href="#hero"
             className="rounded-full bg-navy-800 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-navy-900"
           >
-            Programează-te
+            Book appointment
           </a>
         </nav>
 
         <button
           type="button"
           className="inline-flex items-center justify-center rounded-md p-2 text-navy-700 md:hidden"
-          aria-label={menuOpen ? "Închide meniul" : "Deschide meniul"}
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
         >
@@ -48,7 +48,7 @@ export function Header() {
       </div>
 
       {menuOpen && (
-        <nav className="border-t border-navy-100 px-4 py-4 md:hidden" aria-label="Navigare mobilă">
+        <nav className="border-t border-navy-100 px-4 py-4 md:hidden" aria-label="Mobile navigation">
           <div className="flex flex-col gap-3">
             {NAV_LINKS.map((link) => (
               <a
@@ -65,7 +65,7 @@ export function Header() {
               className="mt-2 rounded-full bg-navy-800 px-5 py-2 text-center text-sm font-medium text-white"
               onClick={() => setMenuOpen(false)}
             >
-              Programează-te
+              Book appointment
             </a>
           </div>
         </nav>

@@ -5,7 +5,7 @@ export function StickyCallBar() {
     <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-navy-700 bg-navy-900 shadow-2xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
         <p className="text-sm font-medium text-navy-100">
-          Sună pentru a face o programare
+          Call to make an appointment
         </p>
         <a
           href={CLINIC.phoneHref}

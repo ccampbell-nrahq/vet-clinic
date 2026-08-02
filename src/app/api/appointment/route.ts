@@ -33,14 +33,14 @@ export async function POST(request: Request) {
 
     if (!validatePayload(body)) {
       return NextResponse.json(
-        { error: "Date invalide. Verificați toate câmpurile obligatorii." },
+        { error: "Invalid data. Please check all required fields." },
         { status: 400 }
       );
     }
 
     if (!process.env.RESEND_API_KEY) {
       return NextResponse.json(
-        { error: "Serviciul de email nu este configurat." },
+        { error: "Email service is not configured." },
         { status: 503 }
       );
     }
@@ -52,7 +52,7 @@ export async function POST(request: Request) {
 
     if (!toEmail || !fromEmail) {
       return NextResponse.json(
-        { error: "Configurarea emailului este incompletă." },
+        { error: "Email configuration is incomplete." },
         { status: 503 }
       );
     }
@@ -63,15 +63,15 @@ export async function POST(request: Request) {
       from: fromEmail,
       to: toEmail,
       replyTo: email,
-      subject: `Cerere programare — ${petName} (${petSpecies})`,
+      subject: `Appointment request — ${petName} (${petSpecies})`,
       html: `
-        <h2>Cerere nouă de programare</h2>
+        <h2>New appointment request</h2>
         <table style="border-collapse:collapse;width:100%;max-width:600px;">
-          <tr><td style="padding:8px;font-weight:bold;">Nume:</td><td style="padding:8px;">${name}</td></tr>
-          <tr><td style="padding:8px;font-weight:bold;">Telefon:</td><td style="padding:8px;">${phone}</td></tr>
+          <tr><td style="padding:8px;font-weight:bold;">Name:</td><td style="padding:8px;">${name}</td></tr>
+          <tr><td style="padding:8px;font-weight:bold;">Phone:</td><td style="padding:8px;">${phone}</td></tr>
           <tr><td style="padding:8px;font-weight:bold;">Email:</td><td style="padding:8px;">${email}</td></tr>
-          <tr><td style="padding:8px;font-weight:bold;">Animal:</td><td style="padding:8px;">${petName} (${petSpecies})</td></tr>
-          <tr><td style="padding:8px;font-weight:bold;">Mesaj:</td><td style="padding:8px;">${message || "—"}</td></tr>
+          <tr><td style="padding:8px;font-weight:bold;">Pet:</td><td style="padding:8px;">${petName} (${petSpecies})</td></tr>
+          <tr><td style="padding:8px;font-weight:bold;">Message:</td><td style="padding:8px;">${message || "—"}</td></tr>
         </table>
       `,
     });
@@ -79,7 +79,7 @@ export async function POST(request: Request) {
     if (error) {
       console.error("Resend error:", error);
       return NextResponse.json(
-        { error: "Nu am putut trimite emailul. Încercați din nou." },
+        { error: "Could not send the email. Please try again." },
         { status: 500 }
       );
     }
@@ -87,7 +87,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: true });
   } catch {
     return NextResponse.json(
-      { error: "A apărut o eroare pe server." },
+      { error: "A server error occurred." },
       { status: 500 }
     );
   }

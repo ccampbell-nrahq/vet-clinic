@@ -7,26 +7,26 @@ export function Contact() {
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-navy-600">
-              Contact & Locație
+              Contact & Location
             </p>
             <h2 className="mt-3 font-serif text-3xl font-bold text-navy-900 md:text-4xl">
-              Vizitați-ne la clinică
+              Visit us at the clinic
             </h2>
             <p className="mt-4 text-navy-600">
-              Suntem situați în centrul Bucureștiului, ușor accesibil cu transportul
-              public sau cu mașina. Așteptăm cu drag să vă cunoaștem!
+              We&apos;re located in central Bucharest, easily accessible by public
+              transport or car. We look forward to meeting you!
             </p>
 
             <dl className="mt-8 space-y-6">
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-navy-500">
-                  Adresă
+                  Address
                 </dt>
                 <dd className="mt-1 text-navy-900">{CLINIC.address}</dd>
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-navy-500">
-                  Telefon
+                  Phone
                 </dt>
                 <dd className="mt-1">
                   <a
@@ -39,7 +39,7 @@ export function Contact() {
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-navy-500">
-                  Program
+                  Hours
                 </dt>
                 <dd className="mt-1 text-navy-900">{CLINIC.hours}</dd>
               </div>
@@ -48,7 +48,7 @@ export function Contact() {
 
           <div className="overflow-hidden rounded-2xl shadow-lg ring-1 ring-navy-200">
             <iframe
-              title="Harta Clinica Veterinara Familiei"
+              title="Family Veterinary Clinic map"
               src={MAP_EMBED_URL}
               width="100%"
               height="400"
