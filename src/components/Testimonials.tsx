@@ -21,10 +21,10 @@ export function Testimonials() {
           {TESTIMONIALS.map((testimonial) => (
             <blockquote
               key={testimonial.name}
-              className="flex flex-col rounded-2xl bg-red-800/50 p-6 ring-1 ring-red-700"
+              className="flex flex-col rounded-2xl bg-red-100 p-6 ring-1 ring-red-200"
             >
               <div className="flex items-center gap-4">
-                <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full ring-2 ring-red-600">
+                <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full ring-2 ring-red-300">
                   <Image
                     src={testimonial.image}
                     alt={testimonial.name}
@@ -34,13 +34,13 @@ export function Testimonials() {
                   />
                 </div>
                 <div>
-                  <cite className="not-italic font-semibold text-white">
+                  <cite className="not-italic font-semibold text-red-900">
                     {testimonial.name}
                   </cite>
-                  <p className="text-xs text-red-300">{testimonial.role}</p>
+                  <p className="text-xs text-red-600">{testimonial.role}</p>
                 </div>
               </div>
-              <p className="mt-4 flex-1 text-sm leading-relaxed text-red-100">
+              <p className="mt-4 flex-1 text-sm leading-relaxed text-red-800">
                 &ldquo;{testimonial.quote}&rdquo;
               </p>
               <div className="mt-4 flex gap-0.5 text-amber-400" aria-label="5 stars">
